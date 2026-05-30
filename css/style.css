@@ -239,7 +239,7 @@ nav .active{
 
   background:
   linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.6)),
-  url('/Assets/bg/hero.png');
+  url('/assets/bg/hero.png');
 
   background-size:cover;
   background-position:center;
