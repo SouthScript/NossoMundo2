@@ -1,0 +1,25 @@
+@media(max-width:900px){
+
+  .hero h1{
+    font-size:45px;
+  }
+
+  nav{
+    display:none;
+  }
+
+  .music-player{
+
+    width:90%;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+  }
+
+  .status-box{
+    grid-template-columns:1fr 1fr;
+  }
+
+}
